@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>10 क्वेश्चन आंसर वेबसाइट - AI रीड</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f7;
+      padding: 30px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .question {
+      background: #fff;
+      padding: 15px 20px;
+      margin: 10px 0;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: background 0.3s;
+      position: relative;
+    }
+    .question:hover {
+      background: #e0e7ff;
+    }
+    .answer {
+      display: none;
+      padding: 10px 20px;
+      background: #f9fafb;
+      margin-bottom: 10px;
+      border-left: 4px solid #4f46e5;
+      border-radius: 0 10px 10px 0;
+    }
+    .read-btn {
+      position: absolute;
+      right: 15px;
+      top: 15px;
+      padding: 5px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      background: #4f46e5;
+      color: white;
+      border: none;
+      border-radius: 6px;
+    }
+    .read-btn:hover {
+      background: #3730a3;
+    }
+  </style>
+</head>
+<body>
+  <h1>📖 10 क्वेश्चन आंसर वेबसाइट - AI रीड</h1>
+
+  <div class="qa">
+    <div class="question">1. प्रश्न 1 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('1. प्रश्न 1 क्या है? उत्तर 1: यह है प्रश्न 1 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 1: यह है प्रश्न 1 का जवाब।</div>
+
+    <div class="question">2. प्रश्न 2 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('2. प्रश्न 2 क्या है? उत्तर 2: यह है प्रश्न 2 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 2: यह है प्रश्न 2 का जवाब।</div>
+
+    <div class="question">3. प्रश्न 3 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('3. प्रश्न 3 क्या है? उत्तर 3: यह है प्रश्न 3 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 3: यह है प्रश्न 3 का जवाब।</div>
+
+    <div class="question">4. प्रश्न 4 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('4. प्रश्न 4 क्या है? उत्तर 4: यह है प्रश्न 4 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 4: यह है प्रश्न 4 का जवाब।</div>
+
+    <div class="question">5. प्रश्न 5 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('5. प्रश्न 5 क्या है? उत्तर 5: यह है प्रश्न 5 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 5: यह है प्रश्न 5 का जवाब।</div>
+
+    <div class="question">6. प्रश्न 6 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('6. प्रश्न 6 क्या है? उत्तर 6: यह है प्रश्न 6 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 6: यह है प्रश्न 6 का जवाब।</div>
+
+    <div class="question">7. प्रश्न 7 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('7. प्रश्न 7 क्या है? उत्तर 7: यह है प्रश्न 7 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 7: यह है प्रश्न 7 का जवाब।</div>
+
+    <div class="question">8. प्रश्न 8 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('8. प्रश्न 8 क्या है? उत्तर 8: यह है प्रश्न 8 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 8: यह है प्रश्न 8 का जवाब।</div>
+
+    <div class="question">9. प्रश्न 9 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('9. प्रश्न 9 क्या है? उत्तर 9: यह है प्रश्न 9 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 9: यह है प्रश्न 9 का जवाब।</div>
+
+    <div class="question">10. प्रश्न 10 क्या है?
+      <button class="read-btn" onclick="event.stopPropagation(); readText('10. प्रश्न 10 क्या है? उत्तर 10: यह है प्रश्न 10 का जवाब।')">🔊 सुनें</button>
+    </div>
+    <div class="answer">उत्तर 10: यह है प्रश्न 10 का जवाब।</div>
+  </div>
+
+  <script>
+    // प्रश्न पर क्लिक करने पर उत्तर दिखाएं/छुपाएं
+    const questions = document.querySelectorAll('.question');
+    questions.forEach(q => {
+      q.addEventListener('click', () => {
+        const answer = q.nextElementSibling;
+        answer.style.display = (answer.style.display === 'block') ? 'none' : 'block';
+      });
+    });
+
+    // Web Speech API का फंक्शन
+    function readText(text) {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel(); // पिछले बोलना रोकें
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'hi-IN'; // हिंदी भाषा
+        window.speechSynthesis.speak(utter);
+      } else {
+        alert("माफ़ करें, आपका ब्राउज़र इस फीचर को सपोर्ट नहीं करता।");
+      }
+    }
+  </script>
+</body>
+</html>
